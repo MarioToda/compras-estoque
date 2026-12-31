@@ -63,18 +63,3 @@ automatizado quando a API nascer:
 Fluxo de time desde a primeira entrega: cada mudança nasce numa branch,
 entra por pull request com descrição do que muda e por quê, e só depois é
 integrada à `main`. O histórico deste repositório é parte da entrega.
-
-## Autor
-
-**Mario Toda Ribeiro**, desenvolvedor de soluções digitais em Fortaleza, CE.
-
-- Portfólio: [mariotoda.github.io](https://mariotoda.github.io)
-- LinkedIn: [linkedin.com/in/mariotodaribeiro](https://www.linkedin.com/in/mariotodaribeiro)
-- GitHub: [github.com/MarioToda](https://github.com/MarioToda)
-
----
-
-*Purchases and inventory API built as a 12-week hands-on lab: data modeling,
-FastAPI, PostgreSQL, automated tests, CI and Docker, with business rules
-treated as contract. Week 1 of 12: repository structure and workflow ready,
-domain modeling next.*
